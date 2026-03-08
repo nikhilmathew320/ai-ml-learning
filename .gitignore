@@ -1,0 +1,18 @@
+# Python Environments
+.venv/
+venv/
+env/
+
+# Data and Models (Never push large files to GitHub)
+data/
+models/
+
+# Jupyter Notebook Cache
+.ipynb_checkpoints/
+
+# PyCharm/IDE config
+.idea/
+
+# Python Cache files
+__pycache__/
+*.pyc
